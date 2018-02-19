@@ -1,4 +1,3 @@
-Welcome to the SitecoreCommerce_XC9 wiki!
 #Requires -Version 3
 param(
     **[string]$SiteName = "Sc91_Xc9.sc"**, 
